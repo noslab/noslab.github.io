@@ -1,1 +1,1 @@
-var maxNewsCnt = 77;
+var maxNewsCnt = 78;
