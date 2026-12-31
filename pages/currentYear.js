@@ -1,1 +1,1 @@
-var thisYear = 2026;
+var thisYear = 2027;
